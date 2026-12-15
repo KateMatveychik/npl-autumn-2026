@@ -33,10 +33,10 @@
 
 | № | Задача | Язык | Ветка | Код | Видео |
 |---|--------|------|-------|-----|-------|
-| 1 | Subsets (LeetCode 78) - рекурсия | Prolog | `2_task_1_prolog` | [subsets.pl](2_algorithms/task_1_prolog/subsets.pl) | [Смотреть видео](https://disk.yandex.ru/i/-7uuxszKlb2SDA) |
-| 2 | Path Sum (LeetCode 112) - рекурсия | Scheme | `2_task_2_scheme` | [path_sum.scm](2_algorithms/task_2_scheme/path_sum.scm) | [Смотреть видео](https://disk.yandex.ru/i/H5UPnHYheMEWQA) |
+| 1 | Subsets (LeetCode 78) - рекурсия | Prolog | `2_task_1_prolog` | [subsets.pl](2_algorithms/task_1_prolog/subsets.pl) | [Смотреть видео](https://drive.google.com/file/d/1VfQaugs30HvbCLgDG15ki7YM2ER0DJEA/view?usp=sharing) |
+| 2 | Path Sum (LeetCode 112) - рекурсия | Scheme | `2_task_2_scheme` | [path_sum.scm](2_algorithms/task_2_scheme/path_sum.scm) | [Смотреть видео](https://drive.google.com/file/d/1zEe4zSAL-AAjB353yj4vcWVGu2jEZRys/view?usp=sharing) |
 | 3 | First Missing Positive (LeetCode 41) | OCaml | `2_task_3_ocaml` | — | — |
-| 4 | Longest Substring Without Repeating Characters (LeetCode 3) | Haskell | `2_task_4_haskell` | [longest_substring.hs](2_algorithms/task_4_haskell/longest_substring.hs) | [Смотреть видео](https://disk.yandex.ru/i/IshDM8yCsxvHLQ) |
+| 4 | Longest Substring Without Repeating Characters (LeetCode 3) | Haskell | `2_task_4_haskell` | [longest_substring.hs](2_algorithms/task_4_haskell/longest_substring.hs) | [Смотреть видео](https://drive.google.com/file/d/1tITALIkiggVAbfRyj-W39lQuqqJCOnvB/view?usp=sharing) |
 
 2.1 **Prolog.** По заданному списку уникальных чисел рекурсивно генерируются все возможные подмножества (включая пустое). Результат выводится в консоль.
 
