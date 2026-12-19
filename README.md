@@ -53,7 +53,7 @@
 | № | Задача | Язык | Ветка | Код | Видео |
 |---|--------|------|-------|-----|-------|
 | 1 | Извлечение незнакомых слов из текста с фильтрацией по словарю | Perl | `3_task_1_perl` | [unknown_words.pl](3_console_io/task_1_perl/unknown_words.pl) | [Смотреть видео](https://drive.google.com/file/d/1IL4AkF_EFA0z53pa1q1uvH_Spem2dLNc/view?usp=sharing) |
-| 2 | Консольный тренажёр иностранных слов (флеш-карточки) | Lua | `3_task_2_lua` | — | — |
+| 2 | Консольный тренажёр иностранных слов (флеш-карточки) | Lua | `3_task_2_lua` | [word_trainer.lua](3_console_io/task_2_lua/word_trainer.lua) | [Смотреть видео](https://drive.google.com/file/d/1xKvbZ60ZLDh_rNaYzkUvhejWskFQs-dn/view?usp=sharing) |
 | 3 | Упаковка и распаковка текстовых файлов в простой двоичный архив | ODIN | `3_task_3_odin` | — | — |
 | 4 | Консольный дневник тренировок с подсчётом рекордов | Nim | `3_task_4_nim` | — | — |
 
