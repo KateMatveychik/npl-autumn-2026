@@ -86,7 +86,7 @@ defmodule TelemetryMonitor do
     end
   end
 
-  # Обходим свои борты: аномалии шлём сразу, накопленную статистику — в конце
+  # Обходим свои борты
   defp worker(chunk, dispatcher) do
     stats = Enum.reduce(chunk, %{alt: {0, nil, nil, 0, 0}, mph: {0, nil, nil, 0, 0}}, fn {tail, recs}, st ->
       {st2, _} = Enum.reduce(recs, {st, nil}, fn r, {acc, prev} ->
