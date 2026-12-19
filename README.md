@@ -12,12 +12,12 @@
 
 Папка: `1_threads/`
 
-| № | Задача | Язык | Ветка | Код                                                 | Видео                                                                                                |
-|---|--------|------|-------|-----------------------------------------------------|------------------------------------------------------------------------------------------------------|
+| № | Задача | Язык | Ветка | Код                                                                          | Видео                                                                                                |
+|---|--------|------|-------|------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|
 | 1 | Параллельное умножение плотных матриц | Kotlin | `1_task_1_kotlin` | [matrix_multiplication.kt](1_threads/task_1_kotlin/matrix_multiplication.kt) | [Смотреть видео](https://drive.google.com/file/d/1BZ5FDkBuF5Pz-DTWFK469ARL12ENdFtz/view?usp=sharing) |
-| 2 | Параллельное решение семейства ОДУ методом Рунге-Кутты 4-го порядка (RK4) | D | `1_task_2_d` | [pendulum_rk4.d](1_threads/task_2_d/pendulum_rk4.d) | [Смотреть видео](https://drive.google.com/file/d/1nlCFiTbwWOHrsrqxhLH2EIGoZk08Niu1/view?usp=sharing) | —                                                                                                    |
-| 3 | Параллельный мониторинг телеметрии датчиков на процессах | Elixir | `1_task_3_elixir` | [telemetry_monitor.exs](1_threads/task_3_elixir/telemetry_monitor.exs) | [Смотреть видео](https://drive.google.com/file/d/1GeVv2tkDf_JjvXLIYRaGiDYUX-aCCsCq/view?usp=sharing) |
-| 4 | Параллельное решение СЛАУ итерационным методом Якоби | Rust | `1_task_4_rust` | —                                                   | —                                                                                                    |
+| 2 | Параллельное решение семейства ОДУ методом Рунге-Кутты 4-го порядка (RK4) | D | `1_task_2_d` | [pendulum_rk4.d](1_threads/task_2_d/pendulum_rk4.d)                          | [Смотреть видео](https://drive.google.com/file/d/1nlCFiTbwWOHrsrqxhLH2EIGoZk08Niu1/view?usp=sharing) | —                                                                                                    |
+| 3 | Параллельный мониторинг телеметрии датчиков на процессах | Elixir | `1_task_3_elixir` | [telemetry_monitor.exs](1_threads/task_3_elixir/telemetry_monitor.exs)       | [Смотреть видео](https://drive.google.com/file/d/1GeVv2tkDf_JjvXLIYRaGiDYUX-aCCsCq/view?usp=sharing) |
+| 4 | Параллельное решение СЛАУ итерационным методом Якоби | Rust | `1_task_4_rust` | [jacobi.rs](1_threads/task_4_rust/jacobi.rs)                                 | [Смотреть видео](https://drive.google.com/file/d/1QnPqgA16PEQf92BsddnNPGf8l75wdBUQ/view?usp=sharing) |
 
 1.1 **Kotlin.** Генерируются две квадратные матрицы размерности N x N. Строки результирующей матрицы делятся на равные горизонтальные полосы между потоками из пула (`ExecutorService`); каждый поток вычисляет свою часть матрицы без блокировок и общих изменяемых ячеек. Главный поток проверяет совпадение результатов с однопоточным расчётом и выводит сравнение времени работы для 1 и N потоков.
 
