@@ -1,0 +1,23 @@
+# Базовый словарь знакомых слов
+the
+a
+an
+and
+in
+of
+to
+is
+are
+we
+it
+on
+at
+for
+with
+before
+every
+our
+very
+clear
+pilot
+flight
