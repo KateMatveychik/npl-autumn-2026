@@ -73,7 +73,7 @@
 |---|--------|------|-------|-----|-------|
 | 1 | TCP-сервер конвертации валют | Ruby | `4_task_1_ruby` | [server.rb](4_client_server/task_1_ruby/server.rb); [client.rb](4_client_server/task_1_ruby/client.rb) | [Смотреть видео](https://drive.google.com/file/d/1fBZvX9tu5s60kSUAFIb4rx-BD9x9EgzP/view?usp=sharing) |
 | 2 | Сетевая игра «Виселица» (Hangman) | Scala | `4_task_2_scala` | [WordServer.scala](4_client_server/task_2_scala/WordServer.scala) [WordClient.scala](4_client_server/task_2_scala/WordClient.scala) | [Смотреть видео](https://drive.google.com/file/d/18FE-Uim7gyxd4ijZLwZnelEddBD_OXZZ/view?usp=sharing)|
-| 3 | Сетевой каталог книг («читательский список») | Julia | `4_task_3_julia` | — | — |
+| 3 | Сетевой каталог книг («читательский список») | Julia | `4_task_3_julia` | [server.jl](4_client_server/task_3_julia/server.jl) [client.jl](4_client_server/task_3_julia/client.jl) | — |
 | 4 | Сетевой сервер бронирования авиабилетов | Erlang | `4_task_4_erlang` | — | — |
 
 4.1 **Ruby.** Сервер хранит таблицу курсов валют и принимает по TCP текстовые команды вида `CONVERT 100 USD RUB` и `RATES`. Клиент отправляет запросы с консоли и выводит пересчитанную сумму.
