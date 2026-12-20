@@ -54,8 +54,8 @@
 |---|--------|------|-------|-----|-------|
 | 1 | Извлечение незнакомых слов из текста с фильтрацией по словарю | Perl | `3_task_1_perl` | [unknown_words.pl](3_console_io/task_1_perl/unknown_words.pl) | [Смотреть видео](https://drive.google.com/file/d/1IL4AkF_EFA0z53pa1q1uvH_Spem2dLNc/view?usp=sharing) |
 | 2 | Консольный тренажёр иностранных слов (флеш-карточки) | Lua | `3_task_2_lua` | [word_trainer.lua](3_console_io/task_2_lua/word_trainer.lua) | [Смотреть видео](https://drive.google.com/file/d/1xKvbZ60ZLDh_rNaYzkUvhejWskFQs-dn/view?usp=sharing) |
-| 3 | Упаковка и распаковка текстовых файлов в простой двоичный архив | ODIN | `3_task_3_odin` | — | — |
-| 4 | Консольный дневник тренировок с подсчётом рекордов | Nim | `3_task_4_nim` | — | — |
+| 3 | Упаковка и распаковка текстовых файлов в простой двоичный архив | ODIN | `3_task_3_odin` | - | - |
+| 4 | Консольный дневник тренировок с подсчётом рекордов | Nim | `3_task_4_nim` | - | - |
 
 3.1 **Perl.** Программа читает текстовый файл и файл-словарь уже известных слов, очищает текст от пунктуации, отсеивает известные слова и подсчитывает частоту оставшихся. Топ самых частых незнакомых слов выводится в консоль, а полный отсортированный список сохраняется в новый файл.
 
@@ -73,8 +73,8 @@
 |---|--------|------|-------|-----|-------|
 | 1 | TCP-сервер конвертации валют | Ruby | `4_task_1_ruby` | [server.rb](4_client_server/task_1_ruby/server.rb); [client.rb](4_client_server/task_1_ruby/client.rb) | [Смотреть видео](https://drive.google.com/file/d/1fBZvX9tu5s60kSUAFIb4rx-BD9x9EgzP/view?usp=sharing) |
 | 2 | Сетевая игра «Виселица» (Hangman) | Scala | `4_task_2_scala` | [WordServer.scala](4_client_server/task_2_scala/WordServer.scala) [WordClient.scala](4_client_server/task_2_scala/WordClient.scala) | [Смотреть видео](https://drive.google.com/file/d/18FE-Uim7gyxd4ijZLwZnelEddBD_OXZZ/view?usp=sharing)|
-| 3 | Сетевой каталог книг («читательский список») | Julia | `4_task_3_julia` | [server.jl](4_client_server/task_3_julia/server.jl) [client.jl](4_client_server/task_3_julia/client.jl) | — |
-| 4 | Сетевой сервер бронирования авиабилетов | Erlang | `4_task_4_erlang` | — | — |
+| 3 | Сетевой каталог книг («читательский список») | Julia | `4_task_3_julia` | [server.jl](4_client_server/task_3_julia/server.jl) [client.jl](4_client_server/task_3_julia/client.jl) | [Смотреть видео](https://drive.google.com/file/d/1KVOGlx3w9KP_tp3ZdeTG14ydZ6kVndw6/view?usp=sharing) |
+| 4 | Сетевой сервер бронирования авиабилетов | Erlang | `4_task_4_erlang` | - | - |
 
 4.1 **Ruby.** Сервер хранит таблицу курсов валют и принимает по TCP текстовые команды вида `CONVERT 100 USD RUB` и `RATES`. Клиент отправляет запросы с консоли и выводит пересчитанную сумму.
 
